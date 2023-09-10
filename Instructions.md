@@ -1,4 +1,4 @@
-# Hello dumbass who couldnt read the READ ME file.
+
 ## these are even further insturctions.
 ### There are three levels.
 **The first top right button press gets you level 1**
